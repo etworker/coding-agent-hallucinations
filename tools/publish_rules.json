@@ -159,8 +159,8 @@
         "regex": "(?i)version\\s*[=:]\\s*['\"]?\\d+(\\.\\d+){3}['\"]?"
       },
       {
-        "name": "LICENSE 版权声明行（公开仓库作者）",
-        "regex": "^Copyright \\(c\\) \\d{4} etworker$"
+        "name": "LICENSE 版权声明行",
+        "regex": "^Copyright \\(c\\) \\d{4}( |$)"
       }
     ],
     "说明_allow": "allow 规则按命中所在的整行判断：整行匹配任一条 allow 时不报。"

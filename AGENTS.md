@@ -52,7 +52,7 @@ tools/
   }
   ```
 
-  `replace` 按顺序执行，大小写不敏感；`forbid` 里的词出现在任何待提交文件中，检查都不通过。这个文件不入库。
+  `replace` 按顺序执行，大小写不敏感；`forbid` 里的词出现在任何待提交文件中，检查都不通过；可选的 `allow` 是正则列表，整行匹配的命中不报（例如本仓库的 GitHub 地址）。这个文件不入库。
 - 占位符统一用 `~`、`%USERPROFILE%`、`D:\work`、`{user}`、`{user-id}`、`{ip}`、`<acct>`、`<iam-user>`、`<email>`。
 - 用户的全局指令文件（AGENTS.md、CLAUDE.md 等）正文不入库，只保留“已移除”的标记。
 

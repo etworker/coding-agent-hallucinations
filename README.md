@@ -133,4 +133,4 @@ Mac 两次，一次浪费了一个请求，一次让我困惑了半小时。Wind
 
 做 Agent 工具的朋友，也许可以看看摘要那一步：摘要里写成“用户要求”的，最好都能对得上一条真人消息。
 
-两次的完整记录，包括时间线、逐条消息索引、模型用量、CloudTrail 查询结果和导出脚本，放在 GitHub 仓库 coding-agent-hallucinations 里，目录分别是 `20261228_win_zcode_ergo_lanbox` 和 `20261228_mac_zcode_ergo_偶极子球电势`。
+两次的完整记录，包括时间线、逐条消息索引、模型用量、CloudTrail 查询结果和导出脚本，放在 GitHub 仓库 [coding-agent-hallucinations](https://github.com/etworker/coding-agent-hallucinations) 里：[Windows LanBox 事件](https://github.com/etworker/coding-agent-hallucinations/tree/main/20261228_win_zcode_ergo_lanbox)，[Mac 偶极子事件](https://github.com/etworker/coding-agent-hallucinations/tree/main/20261228_mac_zcode_ergo_偶极子球电势)。

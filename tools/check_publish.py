@@ -49,8 +49,10 @@ def main():
     priv_path = os.path.join(ROOT, cfg['private_rules'])
     if os.path.isfile(priv_path):
         with open(priv_path, encoding='utf-8') as f:
-            for term in json.load(f).get('forbid', []):
-                pats.append(('私有词表', re.compile(re.escape(term), re.I)))
+            priv = json.load(f)
+        for term in priv.get('forbid', []):
+            pats.append(('私有词表', re.compile(re.escape(term), re.I)))
+        allow += [re.compile(a['regex']) for a in priv.get('allow', [])]
     else:
         print('提示：没有找到 %s，只按通用规则检查。' % cfg['private_rules'])
 
