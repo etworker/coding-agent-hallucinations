@@ -1,0 +1,14 @@
+object MainForm: TMainForm
+  Left = 0
+  Top = 0
+  Caption = 'LanBox'
+  ClientHeight = 680
+  ClientWidth = 1000
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -13
+  Font.Name = 'Microsoft YaHei UI'
+  Position = poScreenCenter
+  LCLVersion = '4.8.0.0'
+end

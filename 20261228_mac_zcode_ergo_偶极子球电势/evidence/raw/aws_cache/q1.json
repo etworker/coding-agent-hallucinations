@@ -1,0 +1,3593 @@
+{
+ "fetchedAt": "2026-12-28 23:47:51",
+ "profile": "ops",
+ "region": "us-east-1",
+ "args": [
+  "cloudtrail",
+  "lookup-events",
+  "--start-time",
+  "2026-12-28T13:27:00Z",
+  "--end-time",
+  "2026-12-28T13:40:00Z",
+  "--page-size",
+  "50",
+  "--max-items",
+  "5000"
+ ],
+ "result": {
+  "Events": [
+   {
+    "EventId": "d2166597-b6ab-4fdc-a316-6f4cf4844681",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:39:50+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:39:50Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "367b12c3-b165-47f0-9eef-feb309096a22",
+     "eventID": "d2166597-b6ab-4fdc-a316-6f4cf4844681",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "ef03083b-f3ce-4c27-bd6c-07e7d01feb5e",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:39:21+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:39:21Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "374f604c-e777-4c79-8eaf-8dec1aac0219",
+     "eventID": "ef03083b-f3ce-4c27-bd6c-07e7d01feb5e",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "87abfa18-11bd-4af7-8a7a-526b03d310ff",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:38:51+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:38:51Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "e901f08b-6a5b-4878-9000-0e930dfd4ddb",
+     "eventID": "87abfa18-11bd-4af7-8a7a-526b03d310ff",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "06476476-52e9-499a-8cf2-e84c01d5a354",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:38:22+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:38:22Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "26b4a7c7-5633-4a72-8ebe-ea12df8bc2ca",
+     "eventID": "06476476-52e9-499a-8cf2-e84c01d5a354",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "d9925719-418e-4380-bf19-09e838472ff2",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:37:51+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:37:51Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "345cc8a1-572c-453d-a58b-0b87d4fb94f0",
+     "eventID": "d9925719-418e-4380-bf19-09e838472ff2",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "0ed23d66-40e9-4831-b345-c98a6982ca1b",
+    "EventName": "SearchTasks",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:37:27+08:00",
+    "ReadOnly": "true",
+    "Username": "{user-id}",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "arn": "arn:aws:ds:us-east-1:<acct>:user/<iam-user>/{user-id}",
+      "accountId": "<acct>",
+      "accessKeyId": "",
+      "userName": "<email>"
+     },
+     "eventTime": "2026-12-28T13:37:27Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "SearchTasks",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "AWS Internal",
+     "userAgent": "AWS Internal",
+     "requestParameters": {
+      "qsUserArn": "arn:aws:ds:us-east-1:<acct>:user/<iam-user>/{user-id}",
+      "customerAccountId": "<acct>",
+      "tasksFilters": {
+       "status": [
+        "OPEN",
+        "CLOSED"
+       ],
+       "taskType": [
+        "APPROVAL_REQUEST"
+       ],
+       "createdBy": [
+        "arn:aws:ds:us-east-1:<acct>:user/<iam-user>/{user-id}"
+       ]
+      },
+      "sortBy": [
+       {
+        "field": "UPDATED_AT",
+        "sortOrder": "DESCENDING"
+       }
+      ],
+      "maxResults": 100
+     },
+     "responseElements": null,
+     "requestID": "2183519f-7acc-42f9-b025-908c786d3ce5",
+     "eventID": "0ed23d66-40e9-4831-b345-c98a6982ca1b",
+     "readOnly": true,
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "clientProvidedHostHeader": "quicksight.us-east-1.amazonaws.com"
+     }
+    }
+   },
+   {
+    "EventId": "6b8ed04b-c941-4add-8019-745903496b6e",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:37:27+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:37:27Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "684b1d03-7541-469a-ad06-725eb2e2920d",
+     "eventID": "6b8ed04b-c941-4add-8019-745903496b6e",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "api/mission-control/runs/count",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "7870eca8-6aac-4963-830e-3a4c68206091",
+    "EventName": "SearchActivities",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:37:27+08:00",
+    "ReadOnly": "true",
+    "Username": "{user-id}",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "arn": "arn:aws:ds:us-east-1:<acct>:user/<iam-user>/{user-id}",
+      "accountId": "<acct>",
+      "accessKeyId": "",
+      "userName": "<email>"
+     },
+     "eventTime": "2026-12-28T13:37:27Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "SearchActivities",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#9c",
+     "requestParameters": {
+      "awsAccountId": "<acct>",
+      "typeFilter": [
+       "CHAT_AGENT_CHAT",
+       "FLOW_CHAT"
+      ],
+      "maxResults": 500
+     },
+     "responseElements": null,
+     "requestID": "dca22633-1916-440d-8acc-7a0de74a3425",
+     "eventID": "7870eca8-6aac-4963-830e-3a4c68206091",
+     "readOnly": true,
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "clientProvidedHostHeader": "quicksight.us-east-1.amazonaws.com"
+     }
+    }
+   },
+   {
+    "EventId": "787b74da-1a0e-4909-b001-65f7c963e5a8",
+    "EventName": "SearchTasks",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:37:27+08:00",
+    "ReadOnly": "true",
+    "Username": "{user-id}",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "arn": "arn:aws:ds:us-east-1:<acct>:user/<iam-user>/{user-id}",
+      "accountId": "<acct>",
+      "accessKeyId": "",
+      "userName": "<email>"
+     },
+     "eventTime": "2026-12-28T13:37:27Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "SearchTasks",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "AWS Internal",
+     "userAgent": "AWS Internal",
+     "requestParameters": {
+      "qsUserArn": "arn:aws:ds:us-east-1:<acct>:user/<iam-user>/{user-id}",
+      "customerAccountId": "<acct>",
+      "tasksFilters": {
+       "status": [
+        "CLOSED"
+       ],
+       "assignee": [
+        {
+         "user": "arn:aws:ds:us-east-1:<acct>:user/<iam-user>/{user-id}"
+        }
+       ],
+       "taskType": [
+        "APPROVAL_REQUEST"
+       ]
+      },
+      "sortBy": [
+       {
+        "field": "UPDATED_AT",
+        "sortOrder": "DESCENDING"
+       }
+      ],
+      "maxResults": 100
+     },
+     "responseElements": null,
+     "requestID": "d6c55f41-e65b-4ac5-a866-f6f17fb70c6d",
+     "eventID": "787b74da-1a0e-4909-b001-65f7c963e5a8",
+     "readOnly": true,
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "clientProvidedHostHeader": "quicksight.us-east-1.amazonaws.com"
+     }
+    }
+   },
+   {
+    "EventId": "b6be5f10-76d7-4231-b28c-38b680e815ce",
+    "EventName": "SearchTasks",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:37:27+08:00",
+    "ReadOnly": "true",
+    "Username": "{user-id}",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "arn": "arn:aws:ds:us-east-1:<acct>:user/<iam-user>/{user-id}",
+      "accountId": "<acct>",
+      "accessKeyId": "",
+      "userName": "<email>"
+     },
+     "eventTime": "2026-12-28T13:37:27Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "SearchTasks",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "AWS Internal",
+     "userAgent": "AWS Internal",
+     "requestParameters": {
+      "qsUserArn": "arn:aws:ds:us-east-1:<acct>:user/<iam-user>/{user-id}",
+      "customerAccountId": "<acct>",
+      "tasksFilters": {
+       "status": [
+        "OPEN"
+       ]
+      },
+      "sortBy": [
+       {
+        "field": "UPDATED_AT",
+        "sortOrder": "DESCENDING"
+       }
+      ],
+      "maxResults": 100
+     },
+     "responseElements": null,
+     "requestID": "9ac5d3d8-c6bd-4986-9cf5-df817188461a",
+     "eventID": "b6be5f10-76d7-4231-b28c-38b680e815ce",
+     "readOnly": true,
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "clientProvidedHostHeader": "quicksight.us-east-1.amazonaws.com"
+     }
+    }
+   },
+   {
+    "EventId": "eb9a64a1-5f05-4d4c-a253-20a971f4d81c",
+    "EventName": "SearchActivities",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:37:27+08:00",
+    "ReadOnly": "true",
+    "Username": "{user-id}",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "arn": "arn:aws:ds:us-east-1:<acct>:user/<iam-user>/{user-id}",
+      "accountId": "<acct>",
+      "accessKeyId": "",
+      "userName": "<email>"
+     },
+     "eventTime": "2026-12-28T13:37:27Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "SearchActivities",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#98",
+     "requestParameters": {
+      "awsAccountId": "<acct>",
+      "typeFilter": [
+       "APP_VISIT"
+      ],
+      "maxResults": 500
+     },
+     "responseElements": null,
+     "requestID": "f4b1c64b-0ceb-48df-b703-4b38ac5ecf2a",
+     "eventID": "eb9a64a1-5f05-4d4c-a253-20a971f4d81c",
+     "readOnly": true,
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "clientProvidedHostHeader": "quicksight.us-east-1.amazonaws.com"
+     }
+    }
+   },
+   {
+    "EventId": "3c76579e-007c-4128-b1d4-dccdd80bb390",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:37:21+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:37:21Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "2310b93c-1bcb-4517-b38d-a2ce20c2ab1e",
+     "eventID": "3c76579e-007c-4128-b1d4-dccdd80bb390",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "7efbe766-0e46-4661-ba10-27f2ed6f4657",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:37:01+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:37:01Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "223ffb63-0e93-4569-a511-e5c80aa5cebe",
+     "eventID": "7efbe766-0e46-4661-ba10-27f2ed6f4657",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "graph/status",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "345127ef-3b5b-4aa0-8bbc-106367eb4ffe",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:36:51+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:36:51Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "c6c1f349-e942-4ef1-a8e9-491821e3a93d",
+     "eventID": "345127ef-3b5b-4aa0-8bbc-106367eb4ffe",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "4b99d099-f99a-4baa-9b17-ee9583eb40d4",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:36:21+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:36:21Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "15d4e53b-acad-4e98-967c-c8a172b32168",
+     "eventID": "4b99d099-f99a-4baa-9b17-ee9583eb40d4",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "32152d80-6343-4599-9643-a0e90f0cdefc",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:35:51+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:35:51Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "8c7000f5-c6d1-4895-8a44-2c7f5b63c421",
+     "eventID": "32152d80-6343-4599-9643-a0e90f0cdefc",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "cc6633dd-5cab-4332-a64e-9dc8f7f8a358",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:35:21+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:35:21Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "d7a910f9-f186-4be8-8525-f0bc0fb2f030",
+     "eventID": "cc6633dd-5cab-4332-a64e-9dc8f7f8a358",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "d831a311-68d4-468f-be79-fdd305b96773",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:35:01+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:35:01Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "11ce15a9-3f7f-488e-bbc9-85678b59e0da",
+     "eventID": "d831a311-68d4-468f-be79-fdd305b96773",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "c146a8aa-dff8-4010-a680-d7bcae5c7735",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:34:52+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:34:52Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "b8b75663-4035-4f29-ac4b-f722d8487e8d",
+     "eventID": "c146a8aa-dff8-4010-a680-d7bcae5c7735",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "1b62781e-b8b4-45b8-a8cc-98c6d4892d60",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:34:21+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:34:21Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "dfaad795-b101-4313-b9ca-aeeb8bf66cac",
+     "eventID": "1b62781e-b8b4-45b8-a8cc-98c6d4892d60",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "7cbaba5e-ccd0-4bd6-ab46-690fdfc8bf57",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:33:57+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:33:57Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "7cbaba5e-ccd0-4bd6-ab46-690fdfc8bf57",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "13f742a3-0f3c-4327-a62c-94f7fd034dc2",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "e4880c1c-e351-4da2-81bb-ce1678cb3f21",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:33:52+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:33:52Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "712ce3cb-1af7-4e3d-82c4-46439602ee11",
+     "eventID": "e4880c1c-e351-4da2-81bb-ce1678cb3f21",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "715949a0-5053-49eb-8472-10360a7217ef",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:33:31+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:33:31Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "13f742a3-0f3c-4327-a62c-94f7fd034dc2",
+     "eventID": "715949a0-5053-49eb-8472-10360a7217ef",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "e7aefac8-2388-4eb9-9ee7-5b4c2b19a813",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:33:22+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:33:22Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "76f6e60a-0d9e-47dd-b45b-aaa26ea9fa76",
+     "eventID": "e7aefac8-2388-4eb9-9ee7-5b4c2b19a813",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "68b763ec-2c0e-495d-b343-f76f43ac2229",
+    "EventName": "EvaluatePermissionsInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:33:18+08:00",
+    "ReadOnly": "true",
+    "Username": "{user-id}",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "arn": "arn:aws:ds:us-east-1:<acct>:user/<iam-user>/{user-id}",
+      "accountId": "<acct>",
+      "accessKeyId": "",
+      "userName": "<email>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:33:18Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "EvaluatePermissionsInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "5eefaa53-3cfc-418f-bc7f-9e81ada16f5d",
+     "eventID": "68b763ec-2c0e-495d-b343-f76f43ac2229",
+     "readOnly": true,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "awsAccountId": "<acct>",
+       "surface": "QUICK_WORK",
+       "connectorId": "e6e4c047-5923-4dec-82ea-3463667ad266",
+       "actionId": "GetSchedule",
+       "userId": "arn:aws:ds:us-east-1:<acct>:user/<iam-user>/{user-id}"
+      },
+      "eventResponseDetails": {
+       "verdict": "ALLOW"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "9adab768-0327-4f1d-baec-4f6d71e9f361",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:32:51+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:32:51Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "d4e0a6a9-400a-446a-942f-e44120f493c2",
+     "eventID": "9adab768-0327-4f1d-baec-4f6d71e9f361",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "7b863627-6722-4722-9aa2-3e548aa45d5d",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:32:21+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:32:21Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "7d06a341-c835-4cf5-877c-5592f395aad7",
+     "eventID": "7b863627-6722-4722-9aa2-3e548aa45d5d",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "1cbc0383-7601-4d0a-9ff4-17b96ef641ed",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:32:14+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:32:14Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "1cbc0383-7601-4d0a-9ff4-17b96ef641ed",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "06a6d116-79cf-4df2-ab6e-79fc5f732062",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "4bfcde44-8aa1-443c-9043-011b7181a4a9",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:32:06+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:32:06Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "06a6d116-79cf-4df2-ab6e-79fc5f732062",
+     "eventID": "4bfcde44-8aa1-443c-9043-011b7181a4a9",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "c9ddebd3-833d-47a2-b9f8-a3ea8fd9c412",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:32:03+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:32:03Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "c9ddebd3-833d-47a2-b9f8-a3ea8fd9c412",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "f29ceab1-e9d4-4690-a354-851a142b98d9",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "7da34dcb-e1fa-49aa-8c70-468567cb5ac7",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:57+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:57Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "f29ceab1-e9d4-4690-a354-851a142b98d9",
+     "eventID": "7da34dcb-e1fa-49aa-8c70-468567cb5ac7",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "03931d2b-a708-4d2a-9a64-f7d4cbfb0a57",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:54+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:54Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "03931d2b-a708-4d2a-9a64-f7d4cbfb0a57",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "ee12f34a-7ed1-473a-8d0f-57064310303c",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "3a94ba71-effa-440f-aeaa-815a7af39e34",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:52+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:31:52Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "c89fa9ad-cdc3-4df4-bfe8-5dc53fbe45c2",
+     "eventID": "3a94ba71-effa-440f-aeaa-815a7af39e34",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "16d7cc5f-2dcf-4b5d-b439-4477551fd896",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:47+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:47Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "ee12f34a-7ed1-473a-8d0f-57064310303c",
+     "eventID": "16d7cc5f-2dcf-4b5d-b439-4477551fd896",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "29fbf427-9d1f-4c38-b7c7-395a62bcd85d",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:43+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:43Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "29fbf427-9d1f-4c38-b7c7-395a62bcd85d",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "2c7049e1-79e6-4c68-9e03-1a0911ed862a",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "c4749561-8625-4131-9de5-215b594ec434",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:41+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:41Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "2c7049e1-79e6-4c68-9e03-1a0911ed862a",
+     "eventID": "c4749561-8625-4131-9de5-215b594ec434",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "2fe632d5-b30a-4f3e-94e6-e64644d668ab",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:37+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:37Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "2fe632d5-b30a-4f3e-94e6-e64644d668ab",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "b5ac6364-58b2-4636-b33d-ba5d7269ec11",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "fdc79666-e355-46be-9783-606bfb7c046a",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:36+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:36Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "b5ac6364-58b2-4636-b33d-ba5d7269ec11",
+     "eventID": "fdc79666-e355-46be-9783-606bfb7c046a",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "bdc9351f-0422-4c16-b3e0-09eb18e646a2",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:29+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:29Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "bdc9351f-0422-4c16-b3e0-09eb18e646a2",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "009fcf41-06db-423e-bc6d-66553a0d9cf9",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "b046ed33-35c5-4067-baca-5d05bbdd1af0",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:28+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:28Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "009fcf41-06db-423e-bc6d-66553a0d9cf9",
+     "eventID": "b046ed33-35c5-4067-baca-5d05bbdd1af0",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "b9505afb-1d3a-4c23-b070-7117c2ffed08",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:25+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:25Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "b9505afb-1d3a-4c23-b070-7117c2ffed08",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "797ba88f-7815-4eb4-aadd-b06c1516755a",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "fec67654-c41c-42dc-b152-847e029506c1",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:22+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:31:22Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "5244feff-174c-42f9-9169-4391e7904e1e",
+     "eventID": "fec67654-c41c-42dc-b152-847e029506c1",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "dd1e5504-aa7c-45c0-94d0-23e971551485",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:20+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:20Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "797ba88f-7815-4eb4-aadd-b06c1516755a",
+     "eventID": "dd1e5504-aa7c-45c0-94d0-23e971551485",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "0a2c9b8c-493f-4a13-bc68-a7369f75308d",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:16+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:16Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "bc4fdc50-1037-40dc-a4bd-092b22327c59",
+     "eventID": "0a2c9b8c-493f-4a13-bc68-a7369f75308d",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "71f7a101-dd3e-4b00-b216-cc00ad92f4c5",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:16+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:16Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "71f7a101-dd3e-4b00-b216-cc00ad92f4c5",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "bc4fdc50-1037-40dc-a4bd-092b22327c59",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "9ca72347-7d4e-412f-a597-33432c64ba56",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:12+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:12Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "9ca72347-7d4e-412f-a597-33432c64ba56",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "ff4f482e-572f-488e-9bb5-5d546730041d",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "5985fe53-67c9-4ac1-99c1-286607462f2e",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:08+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:08Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "ff4f482e-572f-488e-9bb5-5d546730041d",
+     "eventID": "5985fe53-67c9-4ac1-99c1-286607462f2e",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "8e320e46-971f-4a14-a23a-a382bbad8cd6",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:04+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:04Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "8e320e46-971f-4a14-a23a-a382bbad8cd6",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "bc5492af-690c-4ca6-995f-7f556a413baa",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "dabc9c05-adc4-4a93-91c1-fce30f352ee4",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:04+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:04Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "bc5492af-690c-4ca6-995f-7f556a413baa",
+     "eventID": "dabc9c05-adc4-4a93-91c1-fce30f352ee4",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "cadf1192-b2ef-4fcb-8618-9c7288a01a40",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:31:01+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:31:01Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "cadf1192-b2ef-4fcb-8618-9c7288a01a40",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "88947d3d-22e8-4418-97b4-d1b0e53e2376",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "51cfca3c-fbfa-4424-9612-d9c488a5a328",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:30:59+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:30:59Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "88947d3d-22e8-4418-97b4-d1b0e53e2376",
+     "eventID": "51cfca3c-fbfa-4424-9612-d9c488a5a328",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "596164cd-6044-494c-bd88-e5c422a8cb46",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:30:56+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:30:56Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "596164cd-6044-494c-bd88-e5c422a8cb46",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "443c34a3-14d3-4127-b6c0-723dbadbc675",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "75b10ac6-60c1-40fc-8d0c-e96891aa26a3",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:30:55+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:30:55Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "443c34a3-14d3-4127-b6c0-723dbadbc675",
+     "eventID": "75b10ac6-60c1-40fc-8d0c-e96891aa26a3",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "48a3490b-79d8-4595-88a6-2788575de2be",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:30:51+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:30:51Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "334766b7-ba59-4a19-ab1e-e13375bb5a2b",
+     "eventID": "48a3490b-79d8-4595-88a6-2788575de2be",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "2d4642d9-9afa-4d45-90d4-a4e850949204",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:30:50+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:30:50Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "2d4642d9-9afa-4d45-90d4-a4e850949204",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "c4669dfb-0529-47fb-a92e-0e08152c63a0",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "214c3e69-f869-41d1-a68b-59e17b92a9c7",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:30:48+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:30:48Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "c4669dfb-0529-47fb-a92e-0e08152c63a0",
+     "eventID": "214c3e69-f869-41d1-a68b-59e17b92a9c7",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "b11a9faa-f599-49cb-94e8-d2c3b6c7b199",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:30:42+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:30:42Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "b11a9faa-f599-49cb-94e8-d2c3b6c7b199",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "70c258bb-48de-4062-bad0-ffd6c635430d",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "7ec39b28-0826-4447-a829-b3fe7df0fb39",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:30:40+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:30:40Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "70c258bb-48de-4062-bad0-ffd6c635430d",
+     "eventID": "7ec39b28-0826-4447-a829-b3fe7df0fb39",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "8a8e373c-450d-43f1-8498-cbf086f25258",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:30:21+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:30:21Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "ac781057-33ea-4978-8b3e-7cc7bef8587f",
+     "eventID": "8a8e373c-450d-43f1-8498-cbf086f25258",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "0cdc738e-627e-46f2-ae97-a2dca4af8d3f",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:30:01+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:30:01Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "624d3299-2e08-41fc-b624-79f691a8eb89",
+     "eventID": "0cdc738e-627e-46f2-ae97-a2dca4af8d3f",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "01aa2084-07e9-414e-9c25-2e82da5b461d",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:29:51+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:29:51Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "8f1ac231-3125-4db7-950b-bdf509953b3c",
+     "eventID": "01aa2084-07e9-414e-9c25-2e82da5b461d",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "314bfa5d-7670-4ef2-89ae-6c3e32e94a46",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:29:21+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:29:21Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "314bfa5d-7670-4ef2-89ae-6c3e32e94a46",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "cab47c99-c156-4baa-ba66-750ecd013768",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "a79e8325-7e42-4794-8386-658f3425f7e3",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:29:21+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:29:21Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "4a2b5f61-d51a-4298-8f14-936db1031708",
+     "eventID": "a79e8325-7e42-4794-8386-658f3425f7e3",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "7863d47d-408b-41cd-9760-ecf4bd216c02",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:29:16+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:29:16Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "cab47c99-c156-4baa-ba66-750ecd013768",
+     "eventID": "7863d47d-408b-41cd-9760-ecf4bd216c02",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "0ecf9140-fd0f-4a13-b79a-f9fbb4d456c7",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:28:51+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:28:51Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "a203d8fc-8e8e-4731-a283-89b5e6ad5090",
+     "eventID": "0ecf9140-fd0f-4a13-b79a-f9fbb4d456c7",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "145da2e7-dd19-4a7a-bebb-1a8bec675943",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:28:22+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:28:22Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "87a92010-6394-4c42-b8f4-311fdbd94312",
+     "eventID": "145da2e7-dd19-4a7a-bebb-1a8bec675943",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "4e092b23-f101-42d0-9859-997115b581ff",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:27:59+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:27:59Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "4e092b23-f101-42d0-9859-997115b581ff",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "48b5fddd-6c36-4582-a1b5-1b520ccca23e",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "9ec0f1e9-3ea8-430b-ae8f-41e7e14ab301",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:27:58+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:27:58Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "48b5fddd-6c36-4582-a1b5-1b520ccca23e",
+     "eventID": "9ec0f1e9-3ea8-430b-ae8f-41e7e14ab301",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "92f77847-4110-4c9a-bd14-7847f9ed5902",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:27:54+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:27:54Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "92f77847-4110-4c9a-bd14-7847f9ed5902",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "b5e4e32c-b796-4197-bd49-4c353e0f05ef",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "bec56c8f-676d-4159-8af0-9aa4736939ba",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:27:53+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:27:53Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "b5e4e32c-b796-4197-bd49-4c353e0f05ef",
+     "eventID": "bec56c8f-676d-4159-8af0-9aa4736939ba",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "2410924f-c1fe-4e58-b35f-02aef566dfe2",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:27:51+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:27:51Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "8d62f7b6-d609-4999-b485-09c4042f4c31",
+     "eventID": "2410924f-c1fe-4e58-b35f-02aef566dfe2",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "ad47bfc3-a5c7-4819-9e40-a047822378bc",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:27:24+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:27:24Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "ad47bfc3-a5c7-4819-9e40-a047822378bc",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "7508ee13-21f0-46cf-b776-2de5a7393c2e",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "535be39c-453a-47b1-acee-a91a185c2f00",
+    "EventName": "InvokeAgentInternal",
+    "EventSource": "quicksight.amazonaws.com",
+    "EventTime": "2026-12-28T21:27:22+08:00",
+    "ReadOnly": "false",
+    "Username": null,
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "Directory",
+      "accountId": "<acct>",
+      "invokedBy": "quicksight.amazonaws.com"
+     },
+     "eventTime": "2026-12-28T13:27:22Z",
+     "eventSource": "quicksight.amazonaws.com",
+     "eventName": "InvokeAgentInternal",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "quicksight.amazonaws.com",
+     "requestParameters": null,
+     "responseElements": null,
+     "requestID": "51f3a880-fd23-49a7-921e-d7b72b6f9fc8",
+     "eventID": "535be39c-453a-47b1-acee-a91a185c2f00",
+     "readOnly": false,
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "eventRequestDetails": {
+       "path": "local/metrics",
+       "awsAccountId": "<acct>"
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "a7a0d509-a920-46a9-9d54-8c4042e41bcb",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:27:18+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:27:18Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "7508ee13-21f0-46cf-b776-2de5a7393c2e",
+     "eventID": "a7a0d509-a920-46a9-9d54-8c4042e41bcb",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   },
+   {
+    "EventId": "c8c598fc-184a-4fa3-b3aa-44fea52dd7bc",
+    "EventName": "InvokeModelWithResponseStream",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:27:14+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:27:14Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "InvokeModelWithResponseStream",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": null,
+     "responseElements": null,
+     "eventID": "c8c598fc-184a-4fa3-b3aa-44fea52dd7bc",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsServiceEvent",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "serviceEventDetails": {
+      "parentRequestId": "0228bf8c-5d79-49c4-844d-7831b6bd22ac",
+      "AdditionalEventData": {
+       "additionalEntries": {
+        "callWithBearerToken": true,
+        "allowedInferenceRegions": [
+         "*"
+        ],
+        "stream": true
+       }
+      }
+     },
+     "eventCategory": "Management"
+    }
+   },
+   {
+    "EventId": "7cdc8afa-ee62-4210-953d-66aeffe8f875",
+    "EventName": "ChatCompletions",
+    "EventSource": "bedrock.amazonaws.com",
+    "EventTime": "2026-12-28T21:27:13+08:00",
+    "ReadOnly": "true",
+    "Username": "BedrockAPIKey-****",
+    "Resources": [],
+    "CloudTrailEvent": {
+     "eventVersion": "1.11",
+     "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDA…",
+      "arn": "arn:aws:iam::<acct>:user/<iam-user>",
+      "accountId": "<acct>",
+      "userName": "BedrockAPIKey-****"
+     },
+     "eventTime": "2026-12-28T13:27:13Z",
+     "eventSource": "bedrock.amazonaws.com",
+     "eventName": "ChatCompletions",
+     "awsRegion": "us-east-1",
+     "sourceIPAddress": "{ip}#04",
+     "userAgent": "ZCode/4.2.1 ai-sdk/provider-utils/4.0.39 runtime/node.js/24",
+     "requestParameters": {
+      "modelId": "global.amazon.ergo-1.0"
+     },
+     "responseElements": null,
+     "additionalEventData": {
+      "callWithBearerToken": true,
+      "allowedInferenceRegions": [
+       "*"
+      ],
+      "stream": true
+     },
+     "requestID": "0228bf8c-5d79-49c4-844d-7831b6bd22ac",
+     "eventID": "7cdc8afa-ee62-4210-953d-66aeffe8f875",
+     "readOnly": true,
+     "resources": [
+      {
+       "accountId": "<acct>",
+       "type": "AWS::Bedrock::Model",
+       "ARN": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+     ],
+     "eventType": "AwsApiCall",
+     "managementEvent": true,
+     "recipientAccountId": "<acct>",
+     "eventCategory": "Management",
+     "tlsDetails": {
+      "tlsVersion": "TLSv1.3",
+      "cipherSuite": "TLS_AES_128_GCM_SHA256",
+      "clientProvidedHostHeader": "bedrock-runtime.us-east-1.amazonaws.com",
+      "keyExchange": "X25519MLKEM768"
+     }
+    }
+   }
+  ]
+ }
+}

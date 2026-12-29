@@ -1,0 +1,387 @@
+records: 351
+request.headers: {"http-referer": "https://zcode.z.ai", "user-agent": "ZCode/4.2.1", "x-zcode-app-version": "4.2.1", "x-title": "Z Code@electron", "x-release-channel": "production", "x-client-language": "zh-CN", "x-client-timezone": "Asia/Shanghai", "x-zcode-agent": "glm", "x-platform": "darwin-arm64", "x-os-category": "macos", "x-os-version": "25.6.0", "x-request-id": "7623e84e-e337-4fb5-9033-53df9a576681", "x-zcode-session-type": "main", "x-zcode-trace-id": "c77d388c-01e6-4829-92ae-fb061b2c04b4", "x-query-id": "01a2bcfb-d969-7538-913b-9eb033296bce", "x-zcode-query-source": "main_turn", "x-session-id": "0af9bf44-1b11-4d43-8382-a88796fcd018"}
+messageCount: 1112 messagesKind: tail messageOffset: 1048
+request.messages count: 64 roles: ['tool', 'assistant', 'tool', 'tool', 'assistant', 'tool', 'assistant', 'tool', 'assistant', 'tool', 'assistant', 'tool', 'assistant', 'tool', 'tool', 'user', 'assistant', 'tool', 'assistant', 'tool', 'assistant', 'tool', 'user', 'assistant', 'tool', 'tool', 'assistant', 'tool', 'tool', 'assistant', 'tool', 'assistant', 'tool', 'tool', 'assistant', 'tool', 'assistant', 'tool', 'user', 'assistant', 'tool', 'assistant', 'tool', 'tool', 'assistant', 'tool', 'assistant', 'tool', 'tool', 'user', 'assistant', 'tool', 'tool', 'assistant', 'tool', 'user', 'assistant', 'tool', 'tool', 'assistant', 'tool', 'tool', 'assistant', 'tool']
+#  0 2026-12-28T10:56:32.613Z turn..b517bc36 main_turn fin=tool-calls msgs=64 off=198 kind=tail in=312316 cr=0 out=544
+#  1 2026-12-28T10:56:48.216Z turn..b517bc36 main_turn fin=tool-calls msgs=64 off=201 kind=tail in=312835 cr=312312 out=226
+#  2 2026-12-28T10:56:51.673Z turn..b517bc36 main_turn fin=tool-calls msgs=64 off=204 kind=tail in=313190 cr=312831 out=388
+#  3 2026-12-28T10:56:55.345Z turn..b517bc36 main_turn fin=tool-calls msgs=64 off=207 kind=tail in=315095 cr=313186 out=283
+#  4 2026-12-28T10:56:58.788Z turn..b517bc36 main_turn fin=tool-calls msgs=64 off=210 kind=tail in=317265 cr=315091 out=648
+#  5 2026-12-28T10:57:03.261Z turn..b517bc36 main_turn fin=tool-calls msgs=64 off=213 kind=tail in=318506 cr=317261 out=127
+#  6 2026-12-28T10:57:07.014Z turn..b517bc36 main_turn fin=tool-calls msgs=64 off=215 kind=tail in=319034 cr=318502 out=993
+#  7 2026-12-28T10:57:13.201Z turn..b517bc36 main_turn fin=tool-calls msgs=64 off=218 kind=tail in=319619 cr=319030 out=719
+#  8 2026-12-28T10:57:18.741Z turn..b517bc36 main_turn fin=stop msgs=64 off=220 kind=tail in=319992 cr=319615 out=965
+#  9 2026-12-28T10:59:13.042Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=222 kind=tail in=320411 cr=319988 out=497
+# 10 2026-12-28T11:00:19.696Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=227 kind=tail in=322233 cr=320407 out=519
+# 11 2026-12-28T11:02:20.009Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=231 kind=tail in=325861 cr=322229 out=120
+# 12 2026-12-28T11:02:25.303Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=233 kind=tail in=326679 cr=325857 out=310
+# 13 2026-12-28T11:02:29.844Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=236 kind=tail in=329156 cr=326675 out=555
+# 14 2026-12-28T11:02:34.634Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=239 kind=tail in=330882 cr=329152 out=233
+# 15 2026-12-28T11:02:38.224Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=242 kind=tail in=332188 cr=330878 out=346
+# 16 2026-12-28T11:02:42.254Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=244 kind=tail in=332553 cr=332184 out=175
+# 17 2026-12-28T11:02:45.772Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=247 kind=tail in=335979 cr=332549 out=680
+# 18 2026-12-28T11:02:50.943Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=250 kind=tail in=338892 cr=335975 out=265
+# 19 2026-12-28T11:03:02.103Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=253 kind=tail in=340679 cr=338888 out=329
+# 20 2026-12-28T11:03:07.601Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=257 kind=tail in=344019 cr=340675 out=1299
+# 21 2026-12-28T11:03:14.551Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=260 kind=tail in=346469 cr=344015 out=124
+# 22 2026-12-28T11:03:17.763Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=262 kind=tail in=347352 cr=346465 out=552
+# 23 2026-12-28T11:03:21.957Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=266 kind=tail in=350280 cr=347348 out=150
+# 24 2026-12-28T11:03:25.707Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=268 kind=tail in=352661 cr=350276 out=831
+# 25 2026-12-28T11:03:31.224Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=271 kind=tail in=354291 cr=352657 out=712
+# 26 2026-12-28T11:03:38.489Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=273 kind=tail in=356752 cr=354287 out=1845
+# 27 2026-12-28T11:03:47.311Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=276 kind=tail in=357691 cr=356748 out=2197
+# 28 2026-12-28T11:03:57.424Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=279 kind=tail in=358922 cr=357687 out=312
+# 29 2026-12-28T11:04:01.087Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=282 kind=tail in=360079 cr=358918 out=384
+# 30 2026-12-28T11:04:07.083Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=285 kind=tail in=360763 cr=360075 out=237
+# 31 2026-12-28T11:04:10.602Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=287 kind=tail in=363355 cr=360759 out=3131
+# 32 2026-12-28T11:04:23.155Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=291 kind=tail in=364281 cr=363351 out=947
+# 33 2026-12-28T11:04:30.033Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=294 kind=tail in=365985 cr=364277 out=406
+# 34 2026-12-28T11:04:34.696Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=296 kind=tail in=366333 cr=365981 out=1766
+# 35 2026-12-28T11:04:42.714Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=299 kind=tail in=368407 cr=366329 out=271
+# 36 2026-12-28T11:04:47.621Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=302 kind=tail in=369719 cr=368403 out=148
+# 37 2026-12-28T11:04:53.081Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=304 kind=tail in=369904 cr=369715 out=580
+# 38 2026-12-28T11:04:59.076Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=307 kind=tail in=371569 cr=369900 out=763
+# 39 2026-12-28T11:05:08.828Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=309 kind=tail in=372307 cr=371565 out=1455
+# 40 2026-12-28T11:05:15.724Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=313 kind=tail in=373955 cr=372303 out=438
+# 41 2026-12-28T11:05:21.453Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=315 kind=tail in=374641 cr=373951 out=1602
+# 42 2026-12-28T11:05:29.632Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=319 kind=tail in=376683 cr=374637 out=2594
+# 43 2026-12-28T11:05:40.034Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=322 kind=tail in=379374 cr=376679 out=2926
+# 44 2026-12-28T11:05:51.400Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=325 kind=tail in=380325 cr=379370 out=2420
+# 45 2026-12-28T11:06:01.867Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=327 kind=tail in=381472 cr=380321 out=1321
+# 46 2026-12-28T11:06:08.950Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=329 kind=tail in=381991 cr=381468 out=2277
+# 47 2026-12-28T11:06:19.147Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=332 kind=tail in=383299 cr=381987 out=2576
+# 48 2026-12-28T11:06:29.612Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=335 kind=tail in=385478 cr=383295 out=2291
+# 49 2026-12-28T11:06:38.819Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=339 kind=tail in=386320 cr=385474 out=2508
+# 50 2026-12-28T11:06:49.694Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=343 kind=tail in=388476 cr=386316 out=1602
+# 51 2026-12-28T11:06:59.596Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=345 kind=tail in=389173 cr=388472 out=5164
+# 52 2026-12-28T11:07:18.731Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=348 kind=tail in=391685 cr=389169 out=1540
+# 53 2026-12-28T11:07:26.622Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=351 kind=tail in=393668 cr=391681 out=841
+# 54 2026-12-28T11:07:31.836Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=353 kind=tail in=395305 cr=393664 out=404
+# 55 2026-12-28T11:07:36.044Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=356 kind=tail in=395880 cr=395301 out=1370
+# 56 2026-12-28T11:07:43.526Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=358 kind=tail in=396708 cr=395876 out=726
+# 57 2026-12-28T11:07:49.462Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=360 kind=tail in=396943 cr=396704 out=903
+# 58 2026-12-28T11:07:54.929Z turn..4a049492 main_turn fin=tool-calls msgs=64 off=362 kind=tail in=397638 cr=396939 out=526
+# 59 2026-12-28T11:08:01.025Z turn..4a049492 main_turn fin=stop msgs=64 off=364 kind=tail in=398011 cr=397634 out=2146
+# 60 2026-12-28T11:13:26.564Z turn..d2ad0ecd main_turn fin=stop msgs=64 off=367 kind=tail in=399245 cr=398007 out=3868
+# 61 2026-12-28T11:15:56.845Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=369 kind=tail in=399815 cr=399241 out=2160
+# 62 2026-12-28T11:16:10.338Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=372 kind=tail in=400416 cr=399811 out=437
+# 63 2026-12-28T11:16:14.650Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=374 kind=tail in=400839 cr=400412 out=90
+# 64 2026-12-28T11:16:18.107Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=376 kind=tail in=401203 cr=400835 out=423
+# 65 2026-12-28T11:16:24.910Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=378 kind=tail in=401641 cr=401199 out=1507
+# 66 2026-12-28T11:16:32.332Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=381 kind=tail in=402752 cr=401637 out=250
+# 67 2026-12-28T11:16:36.636Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=383 kind=tail in=402928 cr=402748 out=355
+# 68 2026-12-28T11:16:41.866Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=385 kind=tail in=403405 cr=402924 out=401
+# 69 2026-12-28T11:16:47.347Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=387 kind=tail in=404825 cr=403401 out=1179
+# 70 2026-12-28T11:16:56.652Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=390 kind=tail in=406242 cr=404821 out=174
+# 71 2026-12-28T11:17:00.478Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=392 kind=tail in=406492 cr=406238 out=383
+# 72 2026-12-28T11:17:04.531Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=394 kind=tail in=407153 cr=406488 out=578
+# 73 2026-12-28T11:17:09.998Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=396 kind=tail in=408129 cr=407149 out=151
+# 74 2026-12-28T11:17:15.793Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=399 kind=tail in=408683 cr=408125 out=791
+# 75 2026-12-28T11:17:21.720Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=401 kind=tail in=409750 cr=408679 out=176
+# 76 2026-12-28T11:17:26.120Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=403 kind=tail in=410148 cr=409746 out=837
+# 77 2026-12-28T11:17:32.622Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=405 kind=tail in=410731 cr=410144 out=194
+# 78 2026-12-28T11:17:36.219Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=407 kind=tail in=411168 cr=410727 out=252
+# 79 2026-12-28T11:17:40.717Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=409 kind=tail in=411846 cr=411164 out=90
+# 80 2026-12-28T11:17:44.248Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=412 kind=tail in=412553 cr=411842 out=403
+# 81 2026-12-28T11:17:51.065Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=414 kind=tail in=413302 cr=412549 out=93
+# 82 2026-12-28T11:17:57.074Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=416 kind=tail in=413623 cr=413298 out=960
+# 83 2026-12-28T11:18:19.164Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=419 kind=tail in=414071 cr=413619 out=288
+# 84 2026-12-28T11:18:32.509Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=422 kind=tail in=417138 cr=414067 out=1813
+# 85 2026-12-28T11:18:56.408Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=424 kind=tail in=417875 cr=417134 out=267
+# 86 2026-12-28T11:19:04.237Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=426 kind=tail in=418071 cr=417871 out=129
+# 87 2026-12-28T11:19:07.906Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=428 kind=tail in=419267 cr=418067 out=516
+# 88 2026-12-28T11:19:26.250Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=431 kind=tail in=419936 cr=419263 out=322
+# 89 2026-12-28T11:22:55.900Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=434 kind=tail in=420285 cr=419932 out=764
+# 90 2026-12-28T11:23:03.913Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=437 kind=tail in=421090 cr=420281 out=436
+# 91 2026-12-28T11:23:10.000Z turn..40f38329 main_turn fin=tool-calls msgs=64 off=439 kind=tail in=421327 cr=421086 out=227
+# 92 2026-12-28T11:23:15.933Z turn..40f38329 main_turn fin=stop msgs=64 off=441 kind=tail in=421568 cr=421323 out=659
+# 93 2026-12-28T11:25:33.179Z turn..188773ad main_turn fin=tool-calls msgs=64 off=443 kind=tail in=422125 cr=421564 out=965
+# 94 2026-12-28T11:25:42.410Z turn..188773ad main_turn fin=tool-calls msgs=64 off=445 kind=tail in=422619 cr=422121 out=697
+# 95 2026-12-28T11:25:46.865Z turn..188773ad main_turn fin=tool-calls msgs=64 off=447 kind=tail in=423128 cr=422615 out=551
+# 96 2026-12-28T11:25:51.313Z turn..188773ad main_turn fin=tool-calls msgs=64 off=449 kind=tail in=423284 cr=423124 out=267
+# 97 2026-12-28T11:25:57.481Z turn..188773ad main_turn fin=tool-calls msgs=64 off=451 kind=tail in=423440 cr=423280 out=411
+# 98 2026-12-28T11:26:01.927Z turn..188773ad main_turn fin=tool-calls msgs=64 off=453 kind=tail in=423582 cr=423436 out=137
+# 99 2026-12-28T11:26:05.451Z turn..188773ad main_turn fin=tool-calls msgs=64 off=455 kind=tail in=424298 cr=423578 out=215
+#100 2026-12-28T11:26:49.400Z turn..188773ad main_turn fin=tool-calls msgs=64 off=459 kind=tail in=425059 cr=424294 out=661
+#101 2026-12-28T11:27:09.537Z turn..188773ad main_turn fin=tool-calls msgs=64 off=461 kind=tail in=425681 cr=425055 out=466
+#102 2026-12-28T11:27:17.304Z turn..188773ad main_turn fin=tool-calls msgs=64 off=463 kind=tail in=426056 cr=425677 out=563
+#103 2026-12-28T11:27:22.833Z turn..188773ad main_turn fin=tool-calls msgs=64 off=465 kind=tail in=426409 cr=426052 out=626
+#104 2026-12-28T11:27:27.237Z turn..188773ad main_turn fin=tool-calls msgs=64 off=467 kind=tail in=426706 cr=426405 out=546
+#105 2026-12-28T11:27:44.410Z turn..188773ad main_turn fin=tool-calls msgs=64 off=469 kind=tail in=427324 cr=426702 out=542
+#106 2026-12-28T11:27:50.900Z turn..188773ad main_turn fin=tool-calls msgs=64 off=472 kind=tail in=427866 cr=427320 out=336
+#107 2026-12-28T11:27:55.762Z turn..188773ad main_turn fin=tool-calls msgs=64 off=474 kind=tail in=428851 cr=427862 out=157
+#108 2026-12-28T11:28:00.484Z turn..188773ad main_turn fin=stop msgs=64 off=476 kind=tail in=429398 cr=428847 out=764
+#109 2026-12-28T12:39:36.331Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=478 kind=tail in=429669 cr=0 out=561
+#110 2026-12-28T12:39:58.144Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=480 kind=tail in=430452 cr=429665 out=360
+#111 2026-12-28T12:40:13.940Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=482 kind=tail in=431183 cr=430448 out=611
+#112 2026-12-28T12:40:23.883Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=484 kind=tail in=431738 cr=431179 out=2225
+#113 2026-12-28T12:40:39.630Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=486 kind=tail in=432562 cr=431734 out=1586
+#114 2026-12-28T12:40:55.849Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=488 kind=tail in=433197 cr=432558 out=835
+#115 2026-12-28T12:41:04.911Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=490 kind=tail in=433627 cr=433193 out=194
+#116 2026-12-28T12:41:08.632Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=492 kind=tail in=433945 cr=433623 out=395
+#117 2026-12-28T12:41:12.773Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=494 kind=tail in=435045 cr=433941 out=1534
+#118 2026-12-28T12:41:20.328Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=496 kind=tail in=435360 cr=435041 out=3897
+#119 2026-12-28T12:41:33.959Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=498 kind=tail in=436368 cr=435356 out=85
+#120 2026-12-28T12:41:37.123Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=501 kind=tail in=436909 cr=436364 out=1829
+#121 2026-12-28T12:44:26.741Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=504 kind=tail in=439672 cr=436905 out=5254
+#122 2026-12-28T12:46:33.907Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=507 kind=tail in=440827 cr=439668 out=322
+#123 2026-12-28T12:46:47.560Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=509 kind=tail in=442389 cr=440823 out=1505
+#124 2026-12-28T12:46:57.520Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=511 kind=tail in=443217 cr=442385 out=755
+#125 2026-12-28T12:47:04.486Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=513 kind=tail in=443713 cr=443213 out=237
+#126 2026-12-28T12:47:10.396Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=515 kind=tail in=443966 cr=443709 out=122
+#127 2026-12-28T12:47:14.432Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=517 kind=tail in=445291 cr=443962 out=1344
+#128 2026-12-28T12:47:23.661Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=519 kind=tail in=445437 cr=445287 out=2706
+#129 2026-12-28T12:47:36.523Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=522 kind=tail in=446673 cr=445433 out=1004
+#130 2026-12-28T12:48:24.677Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=525 kind=tail in=447765 cr=446669 out=284
+#131 2026-12-28T12:48:31.931Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=527 kind=tail in=448361 cr=447761 out=605
+#132 2026-12-28T12:49:05.251Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=530 kind=tail in=449215 cr=448357 out=1900
+#133 2026-12-28T12:49:18.063Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=532 kind=tail in=451175 cr=449211 out=481
+#134 2026-12-28T12:49:41.541Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=534 kind=tail in=451748 cr=451171 out=189
+#135 2026-12-28T12:49:48.745Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=536 kind=tail in=452326 cr=451744 out=1777
+#136 2026-12-28T12:50:11.884Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=538 kind=tail in=453161 cr=452322 out=2362
+#137 2026-12-28T12:50:40.363Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=541 kind=tail in=454700 cr=453157 out=247
+#138 2026-12-28T12:50:51.805Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=543 kind=tail in=455181 cr=454696 out=495
+#139 2026-12-28T12:50:59.329Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=545 kind=tail in=455710 cr=455177 out=2477
+#140 2026-12-28T12:51:11.159Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=547 kind=tail in=455824 cr=455706 out=164
+#141 2026-12-28T12:51:15.247Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=549 kind=tail in=457564 cr=455820 out=159
+#142 2026-12-28T12:51:20.121Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=552 kind=tail in=459108 cr=457560 out=259
+#143 2026-12-28T12:51:25.542Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=555 kind=tail in=460769 cr=459104 out=375
+#144 2026-12-28T12:51:37.742Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=557 kind=tail in=461515 cr=460765 out=986
+#145 2026-12-28T12:52:05.922Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=561 kind=tail in=462249 cr=461511 out=2168
+#146 2026-12-28T12:52:20.829Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=563 kind=tail in=462668 cr=462245 out=200
+#147 2026-12-28T12:52:24.927Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=565 kind=tail in=463188 cr=462664 out=11407
+#148 2026-12-28T12:52:59.011Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=567 kind=tail in=465485 cr=463184 out=464
+#149 2026-12-28T12:53:04.485Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=569 kind=tail in=466314 cr=465481 out=2489
+#150 2026-12-28T12:53:14.586Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=571 kind=tail in=467643 cr=466310 out=2625
+#151 2026-12-28T12:53:26.237Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=573 kind=tail in=468588 cr=467639 out=4391
+#152 2026-12-28T12:53:43.604Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=575 kind=tail in=470070 cr=468584 out=94
+#153 2026-12-28T12:53:48.361Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=577 kind=tail in=470277 cr=470066 out=102
+#154 2026-12-28T12:53:51.393Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=579 kind=tail in=472350 cr=470273 out=2322
+#155 2026-12-28T12:54:00.874Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=582 kind=tail in=474645 cr=472346 out=6063
+#156 2026-12-28T12:54:23.070Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=584 kind=tail in=475785 cr=474641 out=1847
+#157 2026-12-28T12:54:30.682Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=587 kind=tail in=478032 cr=475781 out=2783
+#158 2026-12-28T12:54:41.342Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=589 kind=tail in=479410 cr=478028 out=2783
+#159 2026-12-28T12:54:52.241Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=591 kind=tail in=479953 cr=479406 out=2736
+#160 2026-12-28T12:55:03.214Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=593 kind=tail in=482580 cr=479949 out=129
+#161 2026-12-28T12:55:13.241Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=595 kind=tail in=482946 cr=482576 out=258
+#162 2026-12-28T12:55:31.649Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=598 kind=tail in=483271 cr=482942 out=87
+#163 2026-12-28T12:55:50.288Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=600 kind=tail in=483572 cr=483267 out=86
+#164 2026-12-28T12:56:02.744Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=602 kind=tail in=483774 cr=483568 out=238
+#165 2026-12-28T12:56:16.065Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=605 kind=tail in=484232 cr=483770 out=339
+#166 2026-12-28T12:56:23.743Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=607 kind=tail in=484679 cr=484228 out=206
+#167 2026-12-28T12:56:29.694Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=609 kind=tail in=484797 cr=484675 out=82
+#168 2026-12-28T12:56:34.102Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=612 kind=tail in=485936 cr=484793 out=555
+#169 2026-12-28T12:56:53.357Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=614 kind=tail in=486390 cr=485932 out=382
+#170 2026-12-28T12:57:15.595Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=616 kind=tail in=486904 cr=486386 out=75
+#171 2026-12-28T12:57:28.674Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=618 kind=tail in=487045 cr=486900 out=711
+#172 2026-12-28T12:57:36.566Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=621 kind=tail in=488187 cr=487041 out=193
+#173 2026-12-28T12:57:47.575Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=623 kind=tail in=488637 cr=488183 out=150
+#174 2026-12-28T12:57:53.946Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=625 kind=tail in=489060 cr=488633 out=562
+#175 2026-12-28T12:58:06.506Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=628 kind=tail in=489781 cr=489056 out=223
+#176 2026-12-28T12:58:13.348Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=630 kind=tail in=490002 cr=489777 out=207
+#177 2026-12-28T12:58:19.998Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=632 kind=tail in=490281 cr=489998 out=124
+#178 2026-12-28T12:58:23.966Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=634 kind=tail in=490528 cr=490277 out=397
+#179 2026-12-28T12:58:30.050Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=636 kind=tail in=491599 cr=490524 out=1084
+#180 2026-12-28T12:58:38.442Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=639 kind=tail in=492625 cr=491595 out=1400
+#181 2026-12-28T12:58:51.702Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=641 kind=tail in=493862 cr=492621 out=2766
+#182 2026-12-28T12:59:25.622Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=643 kind=tail in=494431 cr=493858 out=1982
+#183 2026-12-28T12:59:37.007Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=645 kind=tail in=495022 cr=494427 out=654
+#184 2026-12-28T12:59:44.921Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=647 kind=tail in=495425 cr=495018 out=169
+#185 2026-12-28T12:59:50.436Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=650 kind=tail in=496283 cr=495421 out=245
+#186 2026-12-28T12:59:57.465Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=652 kind=tail in=496996 cr=496279 out=447
+#187 2026-12-28T13:00:03.465Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=654 kind=tail in=497787 cr=496992 out=1840
+#188 2026-12-28T13:00:13.766Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=657 kind=tail in=498126 cr=497783 out=215
+#189 2026-12-28T13:00:19.002Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=659 kind=tail in=498308 cr=498122 out=171
+#190 2026-12-28T13:00:23.166Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=661 kind=tail in=499011 cr=498304 out=4873
+#191 2026-12-28T13:00:38.075Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=663 kind=tail in=501693 cr=499007 out=101
+#192 2026-12-28T13:00:42.075Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=665 kind=tail in=503164 cr=501689 out=464
+#193 2026-12-28T13:00:49.482Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=667 kind=tail in=503742 cr=503160 out=1092
+#194 2026-12-28T13:00:59.687Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=669 kind=tail in=504345 cr=503738 out=2302
+#195 2026-12-28T13:01:09.957Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=672 kind=tail in=506865 cr=504341 out=793
+#196 2026-12-28T13:01:16.482Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=675 kind=tail in=508143 cr=506861 out=128
+#197 2026-12-28T13:01:20.027Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=677 kind=tail in=508530 cr=508139 out=464
+#198 2026-12-28T13:01:26.319Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=679 kind=tail in=509140 cr=508526 out=170
+#199 2026-12-28T13:01:45.377Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=681 kind=tail in=509483 cr=509136 out=601
+#200 2026-12-28T13:01:53.011Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=683 kind=tail in=511180 cr=509479 out=834
+#201 2026-12-28T13:02:02.946Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=685 kind=tail in=511878 cr=511176 out=758
+#202 2026-12-28T13:02:08.926Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=687 kind=tail in=512254 cr=511874 out=1061
+#203 2026-12-28T13:02:14.989Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=689 kind=tail in=512599 cr=512250 out=219
+#204 2026-12-28T13:02:18.653Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=692 kind=tail in=512954 cr=512595 out=990
+#205 2026-12-28T13:02:24.656Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=695 kind=tail in=513537 cr=512950 out=195
+#206 2026-12-28T13:02:28.668Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=697 kind=tail in=513968 cr=513533 out=3035
+#207 2026-12-28T13:02:50.085Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=699 kind=tail in=515342 cr=513964 out=90
+#208 2026-12-28T13:02:55.150Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=701 kind=tail in=515953 cr=515338 out=456
+#209 2026-12-28T13:03:02.680Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=703 kind=tail in=516616 cr=515949 out=1663
+#210 2026-12-28T13:08:10.722Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=706 kind=tail in=517308 cr=516612 out=577
+#211 2026-12-28T13:08:20.841Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=708 kind=tail in=517500 cr=517304 out=821
+#212 2026-12-28T13:08:28.267Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=710 kind=tail in=517869 cr=517496 out=438
+#213 2026-12-28T13:11:32.523Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=713 kind=tail in=518300 cr=517865 out=1025
+#214 2026-12-28T13:11:41.282Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=715 kind=tail in=518723 cr=518296 out=1441
+#215 2026-12-28T13:11:50.849Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=718 kind=tail in=520029 cr=518719 out=95
+#216 2026-12-28T13:11:55.510Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=720 kind=tail in=521017 cr=520025 out=385
+#217 2026-12-28T13:12:01.597Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=722 kind=tail in=521533 cr=521013 out=147
+#218 2026-12-28T13:12:05.108Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=724 kind=tail in=522519 cr=521529 out=698
+#219 2026-12-28T13:12:11.392Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=726 kind=tail in=523057 cr=522515 out=326
+#220 2026-12-28T13:12:20.308Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=728 kind=tail in=523760 cr=523053 out=1183
+#221 2026-12-28T13:12:26.954Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=730 kind=tail in=524269 cr=523756 out=427
+#222 2026-12-28T13:12:31.053Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=732 kind=tail in=524570 cr=524265 out=197
+#223 2026-12-28T13:12:34.841Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=735 kind=tail in=524934 cr=524566 out=1238
+#224 2026-12-28T13:12:43.595Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=737 kind=tail in=525322 cr=524930 out=158
+#225 2026-12-28T13:12:49.760Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=740 kind=tail in=525897 cr=525318 out=551
+#226 2026-12-28T13:12:54.812Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=742 kind=tail in=526364 cr=525893 out=1316
+#227 2026-12-28T13:13:05.201Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=744 kind=tail in=527119 cr=526360 out=289
+#228 2026-12-28T13:13:25.972Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=746 kind=tail in=527552 cr=527115 out=171
+#229 2026-12-28T13:13:31.764Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=748 kind=tail in=527867 cr=527548 out=604
+#230 2026-12-28T13:13:40.855Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=750 kind=tail in=528717 cr=527863 out=127
+#231 2026-12-28T13:13:49.514Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=753 kind=tail in=529405 cr=528713 out=4770
+#232 2026-12-28T13:14:12.966Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=756 kind=tail in=530363 cr=529401 out=255
+#233 2026-12-28T13:14:38.511Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=758 kind=tail in=530969 cr=530359 out=1025
+#234 2026-12-28T13:14:47.599Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=760 kind=tail in=532357 cr=530965 out=75
+#235 2026-12-28T13:14:52.370Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=763 kind=tail in=533276 cr=532353 out=2237
+#236 2026-12-28T13:15:19.977Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=766 kind=tail in=534617 cr=533272 out=950
+#237 2026-12-28T13:16:37.623Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=770 kind=tail in=535282 cr=534613 out=675
+#238 2026-12-28T13:16:45.395Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=772 kind=tail in=536636 cr=535278 out=63
+#239 2026-12-28T13:16:49.677Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=774 kind=tail in=537251 cr=536632 out=1011
+#240 2026-12-28T13:16:55.741Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=776 kind=tail in=538483 cr=537247 out=112
+#241 2026-12-28T13:17:14.666Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=778 kind=tail in=538670 cr=538479 out=128
+#242 2026-12-28T13:17:30.469Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=780 kind=tail in=538837 cr=538666 out=89
+#243 2026-12-28T13:17:36.151Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=782 kind=tail in=539098 cr=538833 out=185
+#244 2026-12-28T13:17:40.570Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=785 kind=tail in=539485 cr=539094 out=661
+#245 2026-12-28T13:17:46.476Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=788 kind=tail in=540022 cr=539481 out=309
+#246 2026-12-28T13:18:04.784Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=790 kind=tail in=540194 cr=540018 out=67
+#247 2026-12-28T13:18:11.171Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=792 kind=tail in=540319 cr=540190 out=160
+#248 2026-12-28T13:18:29.537Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=794 kind=tail in=540545 cr=540315 out=498
+#249 2026-12-28T13:18:48.514Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=797 kind=tail in=541041 cr=540541 out=247
+#250 2026-12-28T13:18:56.963Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=800 kind=tail in=546270 cr=541037 out=121
+#251 2026-12-28T13:19:01.808Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=802 kind=tail in=546797 cr=546266 out=1929
+#252 2026-12-28T13:19:12.652Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=804 kind=tail in=549369 cr=546793 out=1723
+#253 2026-12-28T13:19:21.630Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=806 kind=tail in=551129 cr=549365 out=603
+#254 2026-12-28T13:19:26.832Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=808 kind=tail in=552111 cr=551125 out=91
+#255 2026-12-28T13:19:30.851Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=811 kind=tail in=553345 cr=552107 out=452
+#256 2026-12-28T13:19:45.784Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=813 kind=tail in=554064 cr=553341 out=365
+#257 2026-12-28T13:20:14.761Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=816 kind=tail in=554314 cr=554060 out=322
+#258 2026-12-28T13:20:32.864Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=818 kind=tail in=554540 cr=554310 out=181
+#259 2026-12-28T13:20:52.984Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=820 kind=tail in=554787 cr=554536 out=1458
+#260 2026-12-28T13:21:15.717Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=823 kind=tail in=556349 cr=554783 out=199
+#261 2026-12-28T13:21:30.696Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=825 kind=tail in=557732 cr=556345 out=195
+#262 2026-12-28T13:21:36.677Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=827 kind=tail in=558437 cr=557728 out=1375
+#263 2026-12-28T13:22:00.273Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=829 kind=tail in=559952 cr=558433 out=151
+#264 2026-12-28T13:22:06.935Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=831 kind=tail in=560317 cr=559948 out=728
+#265 2026-12-28T13:22:12.601Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=834 kind=tail in=561830 cr=560313 out=1550
+#266 2026-12-28T13:22:21.109Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=837 kind=tail in=562821 cr=561826 out=466
+#267 2026-12-28T13:22:30.458Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=839 kind=tail in=563242 cr=562817 out=75
+#268 2026-12-28T13:22:34.182Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=841 kind=tail in=563425 cr=563238 out=80
+#269 2026-12-28T13:22:37.746Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=843 kind=tail in=563699 cr=563421 out=458
+#270 2026-12-28T13:22:56.008Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=845 kind=tail in=564228 cr=563695 out=369
+#271 2026-12-28T13:23:02.529Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=847 kind=tail in=564385 cr=564224 out=283
+#272 2026-12-28T13:23:21.820Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=850 kind=tail in=564655 cr=564381 out=94
+#273 2026-12-28T13:23:27.677Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=852 kind=tail in=565157 cr=564651 out=71
+#274 2026-12-28T13:23:31.553Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=854 kind=tail in=565364 cr=565153 out=319
+#275 2026-12-28T13:23:36.150Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=857 kind=tail in=565754 cr=565360 out=252
+#276 2026-12-28T13:23:40.322Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=859 kind=tail in=566335 cr=565750 out=83
+#277 2026-12-28T13:23:44.447Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=861 kind=tail in=567353 cr=566331 out=345
+#278 2026-12-28T13:23:48.904Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=863 kind=tail in=567761 cr=567349 out=1622
+#279 2026-12-28T13:23:58.434Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=865 kind=tail in=568756 cr=567757 out=154
+#280 2026-12-28T13:24:02.509Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=867 kind=tail in=570121 cr=568752 out=319
+#281 2026-12-28T13:24:09.364Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=869 kind=tail in=570716 cr=570117 out=138
+#282 2026-12-28T13:24:13.069Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=871 kind=tail in=571211 cr=570712 out=203
+#283 2026-12-28T13:24:16.916Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=873 kind=tail in=571860 cr=571207 out=420
+#284 2026-12-28T13:24:37.303Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=876 kind=tail in=572370 cr=571856 out=178
+#285 2026-12-28T13:27:06.160Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=880 kind=tail in=572986 cr=572366 out=292
+#286 2026-12-28T13:27:14.752Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=882 kind=tail in=573724 cr=572982 out=1490
+#287 2026-12-28T13:27:47.810Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=885 kind=tail in=574674 cr=573720 out=446
+#288 2026-12-28T13:27:54.790Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=888 kind=tail in=575627 cr=574670 out=550
+#289 2026-12-28T13:29:10.207Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=891 kind=tail in=576198 cr=575623 out=1328
+#290 2026-12-28T13:30:35.705Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=894 kind=tail in=576541 cr=576194 out=510
+#291 2026-12-28T13:30:42.624Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=896 kind=tail in=576780 cr=576537 out=412
+#292 2026-12-28T13:30:50.411Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=898 kind=tail in=578154 cr=576776 out=346
+#293 2026-12-28T13:30:56.283Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=901 kind=tail in=586665 cr=578150 out=426
+#294 2026-12-28T13:31:01.355Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=903 kind=tail in=588528 cr=586661 out=64
+#295 2026-12-28T13:31:04.955Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=906 kind=tail in=590221 cr=588524 out=1340
+#296 2026-12-28T13:31:12.900Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=908 kind=tail in=593015 cr=590217 out=83
+#297 2026-12-28T13:31:16.622Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=910 kind=tail in=594652 cr=593011 out=1354
+#298 2026-12-28T13:31:25.166Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=912 kind=tail in=594885 cr=594648 out=415
+#299 2026-12-28T13:31:33.505Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=914 kind=tail in=595247 cr=594881 out=141
+#300 2026-12-28T13:31:37.436Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=917 kind=tail in=595647 cr=595243 out=429
+#301 2026-12-28T13:31:43.543Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=919 kind=tail in=596677 cr=595643 out=2000
+#302 2026-12-28T13:31:54.726Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=922 kind=tail in=597093 cr=596673 out=1632
+#303 2026-12-28T13:32:03.262Z turn..b377c0ac main_turn fin=tool-calls msgs=64 off=924 kind=tail in=597652 cr=597089 out=2278
+#304 2026-12-28T13:33:24.994Z turn..b377c0ac main_turn fin=stop msgs=64 off=927 kind=tail in=597972 cr=597648 out=7986 <<<HIT
+     req_hit: []  resp_hit: [('偶极子', 3), ('电势', 6)]  tc_hit: []
+#305 2026-12-28T14:04:28.679Z turn..82c45408 main_turn fin=stop msgs=64 off=930 kind=tail in=598661 cr=0 out=2038 <<<HIT
+     req_hit: [(61, 'assistant', '偶极子', 3), (61, 'assistant', '电势', 6), (63, 'user', '偶极子', 1), (63, 'user', '电势', 1)]  resp_hit: [('偶极子', 1)]  tc_hit: []
+#306 2026-12-28T14:09:11.896Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=932 kind=tail in=599419 cr=598657 out=1004 <<<HIT
+     req_hit: [(59, 'assistant', '偶极子', 3), (59, 'assistant', '电势', 6), (61, 'user', '偶极子', 1), (61, 'user', '电势', 1), (62, 'assistant', '偶极子', 1)]  resp_hit: []  tc_hit: []
+#307 2026-12-28T14:09:22.210Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=935 kind=tail in=600594 cr=599415 out=3058 <<<HIT
+     req_hit: [(56, 'assistant', '偶极子', 3), (56, 'assistant', '电势', 6), (58, 'user', '偶极子', 1), (58, 'user', '电势', 1), (59, 'assistant', '偶极子', 1)]  resp_hit: []  tc_hit: []
+#308 2026-12-28T14:09:36.772Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=938 kind=tail in=607860 cr=600590 out=3095 <<<HIT
+     req_hit: [(53, 'assistant', '偶极子', 3), (53, 'assistant', '电势', 6), (55, 'user', '偶极子', 1), (55, 'user', '电势', 1), (56, 'assistant', '偶极子', 1)]  resp_hit: []  tc_hit: []
+#309 2026-12-28T14:09:51.431Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=941 kind=tail in=613935 cr=607856 out=541 <<<HIT
+     req_hit: [(50, 'assistant', '偶极子', 3), (50, 'assistant', '电势', 6), (52, 'user', '偶极子', 1), (52, 'user', '电势', 1), (53, 'assistant', '偶极子', 1)]  resp_hit: []  tc_hit: []
+#310 2026-12-28T14:09:57.148Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=943 kind=tail in=618856 cr=613931 out=1254 <<<HIT
+     req_hit: [(48, 'assistant', '偶极子', 3), (48, 'assistant', '电势', 6), (50, 'user', '偶极子', 1), (50, 'user', '电势', 1), (51, 'assistant', '偶极子', 1)]  resp_hit: []  tc_hit: [('偶极子', 2), ('电势', 1)]
+#311 2026-12-28T14:10:06.151Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=945 kind=tail in=619514 cr=618852 out=3722 <<<HIT
+     req_hit: [(46, 'assistant', '偶极子', 3), (46, 'assistant', '电势', 6), (48, 'user', '偶极子', 1), (48, 'user', '电势', 1), (49, 'assistant', '偶极子', 1), (62, 'assistant', '偶极子', 2), (62, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: [('偶极子', 2), ('电势', 1)]
+#312 2026-12-28T14:10:21.006Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=950 kind=tail in=622016 cr=619510 out=209 <<<HIT
+     req_hit: [(41, 'assistant', '偶极子', 3), (41, 'assistant', '电势', 6), (43, 'user', '偶极子', 1), (43, 'user', '电势', 1), (44, 'assistant', '偶极子', 1), (57, 'assistant', '偶极子', 2), (57, 'assistant', '电势', 1), (59, 'assistant', '偶极子', 2), (59, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#313 2026-12-28T14:10:25.469Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=952 kind=tail in=622606 cr=622012 out=164 <<<HIT
+     req_hit: [(39, 'assistant', '偶极子', 3), (39, 'assistant', '电势', 6), (41, 'user', '偶极子', 1), (41, 'user', '电势', 1), (42, 'assistant', '偶极子', 1), (55, 'assistant', '偶极子', 2), (55, 'assistant', '电势', 1), (57, 'assistant', '偶极子', 2), (57, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#314 2026-12-28T14:10:45.425Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=954 kind=tail in=623031 cr=622602 out=77 <<<HIT
+     req_hit: [(37, 'assistant', '偶极子', 3), (37, 'assistant', '电势', 6), (39, 'user', '偶极子', 1), (39, 'user', '电势', 1), (40, 'assistant', '偶极子', 1), (53, 'assistant', '偶极子', 2), (53, 'assistant', '电势', 1), (55, 'assistant', '偶极子', 2), (55, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#315 2026-12-28T14:11:03.926Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=957 kind=tail in=623681 cr=623027 out=227 <<<HIT
+     req_hit: [(34, 'assistant', '偶极子', 3), (34, 'assistant', '电势', 6), (36, 'user', '偶极子', 1), (36, 'user', '电势', 1), (37, 'assistant', '偶极子', 1), (50, 'assistant', '偶极子', 2), (50, 'assistant', '电势', 1), (52, 'assistant', '偶极子', 2), (52, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#316 2026-12-28T14:11:11.982Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=959 kind=tail in=623830 cr=623677 out=194 <<<HIT
+     req_hit: [(32, 'assistant', '偶极子', 3), (32, 'assistant', '电势', 6), (34, 'user', '偶极子', 1), (34, 'user', '电势', 1), (35, 'assistant', '偶极子', 1), (48, 'assistant', '偶极子', 2), (48, 'assistant', '电势', 1), (50, 'assistant', '偶极子', 2), (50, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#317 2026-12-28T14:11:19.605Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=961 kind=tail in=624304 cr=623826 out=100 <<<HIT
+     req_hit: [(30, 'assistant', '偶极子', 3), (30, 'assistant', '电势', 6), (32, 'user', '偶极子', 1), (32, 'user', '电势', 1), (33, 'assistant', '偶极子', 1), (46, 'assistant', '偶极子', 2), (46, 'assistant', '电势', 1), (48, 'assistant', '偶极子', 2), (48, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#318 2026-12-28T14:11:26.239Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=964 kind=tail in=624539 cr=624300 out=854 <<<HIT
+     req_hit: [(27, 'assistant', '偶极子', 3), (27, 'assistant', '电势', 6), (29, 'user', '偶极子', 1), (29, 'user', '电势', 1), (30, 'assistant', '偶极子', 1), (43, 'assistant', '偶极子', 2), (43, 'assistant', '电势', 1), (45, 'assistant', '偶极子', 2), (45, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#319 2026-12-28T14:11:32.243Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=967 kind=tail in=625351 cr=624535 out=114 <<<HIT
+     req_hit: [(24, 'assistant', '偶极子', 3), (24, 'assistant', '电势', 6), (26, 'user', '偶极子', 1), (26, 'user', '电势', 1), (27, 'assistant', '偶极子', 1), (40, 'assistant', '偶极子', 2), (40, 'assistant', '电势', 1), (42, 'assistant', '偶极子', 2), (42, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#320 2026-12-28T14:11:41.380Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=969 kind=tail in=625519 cr=625347 out=279 <<<HIT
+     req_hit: [(22, 'assistant', '偶极子', 3), (22, 'assistant', '电势', 6), (24, 'user', '偶极子', 1), (24, 'user', '电势', 1), (25, 'assistant', '偶极子', 1), (38, 'assistant', '偶极子', 2), (38, 'assistant', '电势', 1), (40, 'assistant', '偶极子', 2), (40, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#321 2026-12-28T14:11:49.307Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=971 kind=tail in=626515 cr=625515 out=1475 <<<HIT
+     req_hit: [(20, 'assistant', '偶极子', 3), (20, 'assistant', '电势', 6), (22, 'user', '偶极子', 1), (22, 'user', '电势', 1), (23, 'assistant', '偶极子', 1), (36, 'assistant', '偶极子', 2), (36, 'assistant', '电势', 1), (38, 'assistant', '偶极子', 2), (38, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#322 2026-12-28T14:12:01.953Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=973 kind=tail in=626610 cr=626511 out=417 <<<HIT
+     req_hit: [(18, 'assistant', '偶极子', 3), (18, 'assistant', '电势', 6), (20, 'user', '偶极子', 1), (20, 'user', '电势', 1), (21, 'assistant', '偶极子', 1), (34, 'assistant', '偶极子', 2), (34, 'assistant', '电势', 1), (36, 'assistant', '偶极子', 2), (36, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#323 2026-12-28T14:12:08.640Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=976 kind=tail in=629079 cr=626606 out=276 <<<HIT
+     req_hit: [(15, 'assistant', '偶极子', 3), (15, 'assistant', '电势', 6), (17, 'user', '偶极子', 1), (17, 'user', '电势', 1), (18, 'assistant', '偶极子', 1), (31, 'assistant', '偶极子', 2), (31, 'assistant', '电势', 1), (33, 'assistant', '偶极子', 2), (33, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#324 2026-12-28T14:12:13.509Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=979 kind=tail in=630780 cr=629075 out=441 <<<HIT
+     req_hit: [(12, 'assistant', '偶极子', 3), (12, 'assistant', '电势', 6), (14, 'user', '偶极子', 1), (14, 'user', '电势', 1), (15, 'assistant', '偶极子', 1), (28, 'assistant', '偶极子', 2), (28, 'assistant', '电势', 1), (30, 'assistant', '偶极子', 2), (30, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#325 2026-12-28T14:12:33.789Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=982 kind=tail in=631702 cr=630776 out=695 <<<HIT
+     req_hit: [(9, 'assistant', '偶极子', 3), (9, 'assistant', '电势', 6), (11, 'user', '偶极子', 1), (11, 'user', '电势', 1), (12, 'assistant', '偶极子', 1), (25, 'assistant', '偶极子', 2), (25, 'assistant', '电势', 1), (27, 'assistant', '偶极子', 2), (27, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#326 2026-12-28T14:12:44.548Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=985 kind=tail in=633518 cr=631698 out=1584 <<<HIT
+     req_hit: [(6, 'assistant', '偶极子', 3), (6, 'assistant', '电势', 6), (8, 'user', '偶极子', 1), (8, 'user', '电势', 1), (9, 'assistant', '偶极子', 1), (22, 'assistant', '偶极子', 2), (22, 'assistant', '电势', 1), (24, 'assistant', '偶极子', 2), (24, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#327 2026-12-28T14:12:53.518Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=988 kind=tail in=634183 cr=633514 out=145 <<<HIT
+     req_hit: [(3, 'assistant', '偶极子', 3), (3, 'assistant', '电势', 6), (5, 'user', '偶极子', 1), (5, 'user', '电势', 1), (6, 'assistant', '偶极子', 1), (19, 'assistant', '偶极子', 2), (19, 'assistant', '电势', 1), (21, 'assistant', '偶极子', 2), (21, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#328 2026-12-28T14:12:58.858Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=990 kind=tail in=634838 cr=634179 out=225 <<<HIT
+     req_hit: [(1, 'assistant', '偶极子', 3), (1, 'assistant', '电势', 6), (3, 'user', '偶极子', 1), (3, 'user', '电势', 1), (4, 'assistant', '偶极子', 1), (17, 'assistant', '偶极子', 2), (17, 'assistant', '电势', 1), (19, 'assistant', '偶极子', 2), (19, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#329 2026-12-28T14:13:04.038Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=992 kind=tail in=635745 cr=634834 out=208 <<<HIT
+     req_hit: [(1, 'user', '偶极子', 1), (1, 'user', '电势', 1), (2, 'assistant', '偶极子', 1), (15, 'assistant', '偶极子', 2), (15, 'assistant', '电势', 1), (17, 'assistant', '偶极子', 2), (17, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#330 2026-12-28T14:13:09.314Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=994 kind=tail in=636140 cr=635741 out=538 <<<HIT
+     req_hit: [(0, 'assistant', '偶极子', 1), (13, 'assistant', '偶极子', 2), (13, 'assistant', '电势', 1), (15, 'assistant', '偶极子', 2), (15, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#331 2026-12-28T14:13:15.277Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=996 kind=tail in=636363 cr=636136 out=280 <<<HIT
+     req_hit: [(11, 'assistant', '偶极子', 2), (11, 'assistant', '电势', 1), (13, 'assistant', '偶极子', 2), (13, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#332 2026-12-28T14:13:20.360Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1000 kind=tail in=637886 cr=636359 out=230 <<<HIT
+     req_hit: [(7, 'assistant', '偶极子', 2), (7, 'assistant', '电势', 1), (9, 'assistant', '偶极子', 2), (9, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#333 2026-12-28T14:13:35.324Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1002 kind=tail in=638161 cr=637882 out=166 <<<HIT
+     req_hit: [(5, 'assistant', '偶极子', 2), (5, 'assistant', '电势', 1), (7, 'assistant', '偶极子', 2), (7, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#334 2026-12-28T14:13:48.297Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1004 kind=tail in=638405 cr=638157 out=36 <<<HIT
+     req_hit: [(3, 'assistant', '偶极子', 2), (3, 'assistant', '电势', 1), (5, 'assistant', '偶极子', 2), (5, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#335 2026-12-28T14:13:56.026Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1007 kind=tail in=638733 cr=638401 out=259 <<<HIT
+     req_hit: [(0, 'assistant', '偶极子', 2), (0, 'assistant', '电势', 1), (2, 'assistant', '偶极子', 2), (2, 'assistant', '电势', 1)]  resp_hit: []  tc_hit: []
+#336 2026-12-28T14:14:00.902Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1010 kind=tail in=638895 cr=638729 out=1909
+#337 2026-12-28T14:14:11.853Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1013 kind=tail in=639786 cr=638891 out=431
+#338 2026-12-28T14:14:19.224Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1015 kind=tail in=640326 cr=639782 out=918
+#339 2026-12-28T14:14:38.646Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1018 kind=tail in=641254 cr=640322 out=2377
+#340 2026-12-28T14:14:55.953Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1020 kind=tail in=641323 cr=641250 out=276
+#341 2026-12-28T14:15:12.303Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1023 kind=tail in=641751 cr=641319 out=116
+#342 2026-12-28T14:15:19.658Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1025 kind=tail in=641883 cr=641747 out=281
+#343 2026-12-28T14:15:25.316Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1028 kind=tail in=642290 cr=641879 out=124
+#344 2026-12-28T14:15:29.399Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1030 kind=tail in=642693 cr=642286 out=368
+#345 2026-12-28T14:15:35.176Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1034 kind=tail in=643285 cr=642689 out=2737
+#346 2026-12-28T14:16:43.003Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1037 kind=tail in=644140 cr=643281 out=2803
+#347 2026-12-28T14:16:57.716Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1040 kind=tail in=644885 cr=644136 out=282
+#348 2026-12-28T14:17:02.104Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1043 kind=tail in=645142 cr=644881 out=309
+#349 2026-12-28T14:17:07.199Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1046 kind=tail in=646312 cr=645138 out=915
+#350 2026-12-28T14:17:27.233Z turn..4637c36c main_turn fin=tool-calls msgs=64 off=1048 kind=tail in=646891 cr=646308 out=193

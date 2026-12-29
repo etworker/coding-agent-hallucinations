@@ -1,0 +1,1 @@
+Unhandled: ELayoutException: TControl.ChangeBounds loop detected :TColorPalette Left=426,Top=540,Width=304,Height=44 NewLeft=426,NewTop=540,NewWidth=314,NewHeight=44

@@ -1,0 +1,38 @@
+lines: 346 total bytes: 58750175
+max line bytes: 244405 at 5
+
+key sets:
+345 ('attempt', 'completedAt', 'durationMs', 'model', 'querySource', 'request', 'requestId', 'response', 'sessionId', 'startedAt', 'traceId', 'turnId', 'type')
+1 ('attempt', 'completedAt', 'durationMs', 'model', 'modelIOReset', 'querySource', 'request', 'requestId', 'response', 'sessionId', 'startedAt', 'traceId', 'turnId', 'type')
+
+--- FIRST ---
+completedAt => "2026-12-28T10:56:48.071Z"
+durationMs => 15458
+requestId => "d0010837-ef65-42f2-b650-7cf740815d7b"
+attempt => 1
+model => {"modelId": "global.amazon.ergo-1.0", "providerId": "aws-bedrock"}
+request => {"body": {"model": "global.amazon.ergo-1.0", "tools": [{"type": "function", "function": {"name": "Agent", "description": "Launch a new agent to handle complex, multi-step tasks. Each agent type has specific capabilities and tools available to it.\n\nAvailable agent types are listed in <system-remind...
+response => {"finishReason": "tool-calls", "headers": {"connection": "keep-alive", "content-type": "text/event-stream", "date": "Mon, 28 Dec 2026 10:56:46 GMT", "transfer-encoding": "chunked", "x-amzn-requestid": "6b66604c-b69c-481e-bc8e-b574ab1ca3f4", "x-request-id": "6b66604c-b69c-481e-bc8e-b574ab1ca3f4"}, "m...
+sessionId => "sess_0af9bf44-1b11-4d43-8382-a88796fcd018"
+querySource => "main_turn"
+startedAt => "2026-12-28T10:56:32.613Z"
+traceId => "c77d388c-01e6-4829-92ae-fb061b2c04b4"
+turnId => "turn_166909a6-22e9-4a3a-b5b3-46cab517bc36"
+type => "model_io"
+modelIOReset => {"maxFileBytes": 67108864, "previousFileBytes": 67237193, "reason": "session_file_size_limit"}
+
+--- LAST ---
+completedAt => "2026-12-28T14:15:48.706Z"
+durationMs => 13530
+requestId => "ee73f3a7-d041-4ecd-89b0-503e355d4477"
+attempt => 1
+model => {"modelId": "global.amazon.ergo-1.0", "providerId": "aws-bedrock"}
+request => {"body": {"model": "global.amazon.ergo-1.0", "tools": [{"type": "function", "function": {"name": "Agent", "description": "Launch a new agent to handle complex, multi-step tasks. Each agent type has specific capabilities and tools available to it.\n\nAvailable agent types are listed in <system-remind...
+response => {"finishReason": "tool-calls", "headers": {"connection": "keep-alive", "content-type": "text/event-stream", "date": "Mon, 28 Dec 2026 14:15:40 GMT", "transfer-encoding": "chunked", "x-amzn-requestid": "ba4fdb88-d015-4b14-8392-3f859e6d2580", "x-request-id": "ba4fdb88-d015-4b14-8392-3f859e6d2580"}, "m...
+sessionId => "sess_0af9bf44-1b11-4d43-8382-a88796fcd018"
+querySource => "main_turn"
+startedAt => "2026-12-28T14:15:35.176Z"
+traceId => "c77d388c-01e6-4829-92ae-fb061b2c04b4"
+turnId => "turn_4610eed8-bf85-45f6-8271-53474637c36c"
+type => "model_io"
+Shell cwd was reset to ~/Documents/code/fpc/ALTEverything
